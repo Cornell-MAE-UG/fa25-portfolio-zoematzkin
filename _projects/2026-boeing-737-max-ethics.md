@@ -1,11 +1,9 @@
 ---
 layout: project
-title: "What Boeing Should Have Done Before the 737 MAX Entered Service"
-description: An engineering ethics case study examining the 737 MAX crashes and the responsibilities of engineers, Boeing leadership, and the FAA.
+title: "Boeing Ethical Analysis"
+description: Boeing 737 MAX Ethical Analysis
 image: /assets/images/boeing-737-max-10-1g002-landing-fia-2022.jpg
 ---
-
-**MAE 4300 | Engineering Ethics**
 
 In October 2018, Lion Air Flight 610 crashed shortly after takeoff. Ethiopian Airlines Flight 302 crashed the following March. Both flights used the Boeing 737 MAX, and 346 people died across the two crashes. Studying this case raised three central questions: Should Boeing's engineers have done more to establish that the new flight-control system was safe? What should Boeing have told pilots, airlines, and the public? And how much influence should competition with Airbus have had on the program's schedule?
 
@@ -48,15 +46,3 @@ These actions would give engineers a place to raise concerns and give those with
 ## Conclusion
 
 Boeing should have taken more time to test how crews would experience an MCAS failure, communicated what pilots and airlines needed to know, and given independent safety reviewers the authority to delay release. The part of this case that remains most significant to me as a mechanical engineering student is how easily a pilot's response can become an assumption in a safety analysis. If the design depends on a person recognizing a failure and acting within seconds, that response is part of what engineers need to design for and test.
-
-## References
-
-1. U.S. House Committee on Transportation and Infrastructure. (2020). *The Design, Development & Certification of the Boeing 737 MAX*.
-2. National Transportation Safety Board. (2019). *Assumptions Used in the Safety Assessment Process and the Effects of Multiple Alerts and Indications on Pilot Performance* (ASR-19/01).
-3. American Society of Mechanical Engineers. (2021). *Code of Ethics of Engineers* (Society Policy P-15.7).
-4. U.S. Department of Transportation, Office of Inspector General. (2021). *Weaknesses in FAA's Certification and Delegation Processes Hindered Its Oversight of the 737 MAX 8*.
-5. MAE 4300 course handout. *Sample Responses for Luegenbiehl Framework Steps 9 and 10*.
-
-### Course worksheets
-
-MAE 4300 Week 7: issue selection and narrowing; Week 8: evidence and assumptions; Week 9: definitions and ethical analysis.
