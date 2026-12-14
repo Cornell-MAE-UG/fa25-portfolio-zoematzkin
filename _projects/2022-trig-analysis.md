@@ -8,7 +8,7 @@ image: /assets/images/windturbineimage.png
 
 <div class="pdf-container" style="margin: 20px 0;">
     <iframe 
-        src="{{ '/assets/mechFinal.pdf' | relative_url }}" 
+        src="{{ '/assets/4272port.pdf' | relative_url }}" 
         width="100%" 
         height="600px" 
         style="border: none;">
