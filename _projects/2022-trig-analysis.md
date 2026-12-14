@@ -1,8 +1,8 @@
 ---
 layout: project
-title: Mechatronics Robot
-description: A robot designed to contain as many cubes as possible
-image: /assets/images/robot.png
+title: 4272 project
+description: wind turbine design
+image: /assets/images/windturbineimage.png
 ---
 
 
